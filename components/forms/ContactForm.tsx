@@ -25,12 +25,13 @@ export function ContactForm() {
 
     if (
       !data.name?.trim() ||
+      !data.company?.trim() ||
       !data.email?.trim() ||
       !data.message?.trim()
     ) {
       setStatus({
         kind: "error",
-        message: "Please fill in your name, email and message.",
+        message: "Please fill in your name, company, email and message.",
       });
       return;
     }
@@ -136,6 +137,7 @@ export function ContactForm() {
           id="company"
           type="text"
           autoComplete="organization"
+          required
           maxLength={160}
         />
 
