@@ -16,12 +16,8 @@ export const metadata: Metadata = {
   description: 'Run surveys, analyze responses, and make clear, actionable decisions faster with Cobalt Analytix.',
   generator: 'Cobalt Analytix',
   icons: {
-    icon: [
-      {
-        url: '/company_assets/Cobalt_C_Logo.png',
-      },
-    ],
-    apple: '/company_assets/cobalt-logo-final-black.png',
+    icon: { url: '/icon.png', type: 'image/png', sizes: '192x192' },
+    apple: '/apple-icon.png',
   },
 }
 
